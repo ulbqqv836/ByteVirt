@@ -6,6 +6,8 @@ ByteVirt is a VPS hosting provider that's been making waves since 2023. Think of
 
 The company offers VPS solutions across multiple global locations including Los Angeles, Japan, Singapore, Hong Kong, Taiwan, and Turkey. What makes ByteVirt stand out is their focus on China-optimized routes, particularly their CN2 GIA offerings. If you're running websites, applications, or services that need reliable connectivity between Asia and North America, ByteVirt positions itself as an affordable gateway without sacrificing performance.
 
+<img width="3292" height="1854" alt="image" src="https://github.com/user-attachments/assets/a4705c95-8326-4499-bd1c-707bc1a9a0e4" />
+
 Their infrastructure runs on AMD EPYC processors with KVM virtualization, and every plan comes with SSD storage, snapshot functionality, and IPv4/IPv6 addresses. The company has built a reputation for offering small-configuration packages that larger providers typically don't bother with, making them appealing for personal blogs, lightweight applications, or anyone wanting to test CN2 GIA performance without committing to expensive plans.
 
 <img width="3407" height="1862" alt="image" src="https://github.com/user-attachments/assets/5da57c37-f371-431f-918b-a684136590a0" />
